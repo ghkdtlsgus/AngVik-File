@@ -1,0 +1,165 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="다이렉트">
+      <UniqueIdentifier>{ea2755bc-b978-4cb4-b53c-72d104e518db}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="매니저">
+      <UniqueIdentifier>{c4850857-8b70-448d-ae45-ed2e24461474}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="매니저\오브젝트 매니저">
+      <UniqueIdentifier>{85a83571-6610-4046-b3bd-7928eaae58f5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="매니저\오브젝트 매니저\몬스터 매니저">
+      <UniqueIdentifier>{f33a4575-91aa-4753-9918-9976ab0fb815}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="매니저\오브젝트 매니저\아이템 매니저">
+      <UniqueIdentifier>{56e57302-d4b5-4a8b-b946-d99416bfce96}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="매니저\씬 매니저">
+      <UniqueIdentifier>{96ebf313-7d56-45ad-823d-79d51066ee65}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="매니저\스프라이트 매니저">
+      <UniqueIdentifier>{0eb72f48-82e4-45a8-93d5-48aec3666782}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="씬">
+      <UniqueIdentifier>{980306c0-ce63-419f-8414-6f475f28ddcf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI">
+      <UniqueIdentifier>{19b3deb9-ffa7-4ef8-b715-c6fe7e4dcac7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="매니저\오브젝트 매니저\이펙트 매니저">
+      <UniqueIdentifier>{d9121d7d-af64-49d3-86db-7938fcad26d1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="씬\메인게임">
+      <UniqueIdentifier>{f0975a73-d78b-462a-8648-836538e87808}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="씬\타이틀">
+      <UniqueIdentifier>{41b4b0bb-a3a1-426d-85b8-719cf48547cd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="스테이지">
+      <UniqueIdentifier>{b1b61a17-2757-4f95-a2dd-903640e49613}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="매니저\사운드 매니저">
+      <UniqueIdentifier>{eb0d4de5-0df7-407e-8ddd-519f00858cc8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="오브젝트">
+      <UniqueIdentifier>{8e8609a3-1153-4983-a605-b79fd89f9697}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="오브젝트\플레이어">
+      <UniqueIdentifier>{cfbfe065-e674-4cc4-9bb8-461e9ee9cbea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="오브젝트\몬스터">
+      <UniqueIdentifier>{f16780de-b705-4fbe-8b6d-0943ac9cb790}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="오브젝트\이펙트">
+      <UniqueIdentifier>{4f666f42-dcb8-438d-b2a6-b5929c5003cb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="씬\로딩">
+      <UniqueIdentifier>{4c8e5ba7-597b-4b4c-a5d7-d451ab4b747d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="유틸 및 기타">
+      <UniqueIdentifier>{dc0bd5c2-be64-4185-9f65-3267cb7c437d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="오브젝트\컬라이더">
+      <UniqueIdentifier>{1790ea84-44f6-44b9-8cf8-4e420f897181}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="카메라">
+      <UniqueIdentifier>{cb32acc1-294e-4e35-83c1-054526d6b560}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="지형">
+      <UniqueIdentifier>{aaf7f48d-af09-4485-a6b7-870712161e54}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="2DTeamPrjectFW_2.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="Scene.h" />
+    <ClInclude Include="SceneManager.h" />
+    <ClInclude Include="Singleton.h" />
+    <ClInclude Include="SpriteManager.h" />
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="targetver.h" />
+    <ClInclude Include="Terrain.h" />
+    <ClInclude Include="Title.h" />
+    <ClInclude Include="Bird.h" />
+    <ClInclude Include="Camera.h" />
+    <ClInclude Include="Collider.h" />
+    <ClInclude Include="DXApp.h" />
+    <ClInclude Include="DXSprite.h" />
+    <ClInclude Include="DXUtil.h" />
+    <ClInclude Include="Effect.h" />
+    <ClInclude Include="EffectManager.h" />
+    <ClInclude Include="KeyManager.h" />
+    <ClInclude Include="Loading.h" />
+    <ClInclude Include="MainGame.h" />
+    <ClInclude Include="MakeData.h" />
+    <ClInclude Include="Monster.h" />
+    <ClInclude Include="MonsterManager.h" />
+    <ClInclude Include="Object.h" />
+    <ClInclude Include="Obstacle.h" />
+    <ClInclude Include="DeveloperMode.h" />
+    <ClInclude Include="Greenbullet.h" />
+    <ClInclude Include="util.h" />
+    <ClInclude Include="randomFunction.h" />
+    <ClInclude Include="InvenSlot.h" />
+    <ClInclude Include="Inventory.h" />
+    <ClInclude Include="MapEditor.h" />
+    <ClInclude Include="Skeleton.h" />
+    <ClInclude Include="TreasureBox.h" />
+    <ClInclude Include="Egg.h" />
+    <ClInclude Include="Stage.h" />
+    <ClInclude Include="Attckbird.h" />
+    <ClInclude Include="Sheep.h" />
+    <ClInclude Include="Item.h" />
+    <ClInclude Include="ItemManager.h" />
+    <ClInclude Include="Player.h" />
+    <ClInclude Include="SoundManager.h" />
+    <ClInclude Include="StageManager.h" />
+    <ClInclude Include="EggItem.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Scene.cpp" />
+    <ClCompile Include="SceneManager.cpp" />
+    <ClCompile Include="SpriteManager.cpp" />
+    <ClCompile Include="stdafx.cpp" />
+    <ClCompile Include="Terrain.cpp" />
+    <ClCompile Include="Title.cpp" />
+    <ClCompile Include="winmain.cpp" />
+    <ClCompile Include="Bird.cpp" />
+    <ClCompile Include="Camera.cpp" />
+    <ClCompile Include="Collider.cpp" />
+    <ClCompile Include="DXApp.cpp" />
+    <ClCompile Include="DXSprite.cpp" />
+    <ClCompile Include="DXUtil.cpp" />
+    <ClCompile Include="Effect.cpp" />
+    <ClCompile Include="EffectManager.cpp" />
+    <ClCompile Include="KeyManager.cpp" />
+    <ClCompile Include="Loading.cpp" />
+    <ClCompile Include="MainGame.cpp" />
+    <ClCompile Include="MakeData.cpp" />
+    <ClCompile Include="Monster.cpp" />
+    <ClCompile Include="MonsterManager.cpp" />
+    <ClCompile Include="Object.cpp" />
+    <ClCompile Include="Obstacle.cpp" />
+    <ClCompile Include="DeveloperMode.cpp" />
+    <ClCompile Include="Greenbullet.cpp" />
+    <ClCompile Include="InvenSlot.cpp" />
+    <ClCompile Include="Inventory.cpp" />
+    <ClCompile Include="MapEditor.cpp" />
+    <ClCompile Include="Skeleton.cpp" />
+    <ClCompile Include="TreasureBox.cpp" />
+    <ClCompile Include="Egg.cpp" />
+    <ClCompile Include="Stage.cpp" />
+    <ClCompile Include="Attckbird.cpp" />
+    <ClCompile Include="Sheep.cpp" />
+    <ClCompile Include="Item.cpp" />
+    <ClCompile Include="ItemManager.cpp" />
+    <ClCompile Include="Player.cpp" />
+    <ClCompile Include="SoundManager.cpp" />
+    <ClCompile Include="StageManager.cpp" />
+    <ClCompile Include="EggItem.cpp" />
+  </ItemGroup>
+</Project>

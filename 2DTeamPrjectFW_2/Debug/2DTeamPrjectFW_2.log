@@ -1,0 +1,2 @@
+﻿  stdafx.cpp
+d:\2d 파일\3.21앙빅 마지막\2dteamprjectfw_2\targetver.h(8): fatal error C1083: 포함 파일을 열 수 없습니다. 'SDKDDKVer.h': No such file or directory
